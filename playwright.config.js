@@ -21,7 +21,7 @@ const config = ({
       name: 'chrome',
       use: {
         browserName: 'chromium',
-        headless: false,
+        headless: process.env.CI ? true : false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
