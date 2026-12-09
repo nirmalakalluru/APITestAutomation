@@ -2,7 +2,7 @@
 const { test, expect } = require('@playwright/test'); // 1) Import Playwright Test + assertion library
 
 // 2) Load your JSON test data (Node can import JSON directly)
-const dataset = require('../utils/CloudBerryStoreTestData.json'); // path may be ../Utils in your project
+const dataset = require('../Utils/CloudBerryStoreTestData.json'); // path may be ../Utils in your project
 const users = dataset.Sheet1; // 3) Get the array of users from "Sheet1"
 
 // 4) Loop through each user record and create a separate test
